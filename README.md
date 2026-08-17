@@ -1,27 +1,27 @@
 # Türkiye Finans Uygulaması 💳📊
 
-Türkiye Finans staj programı kapsamında geliştirilen, modern mimariye ve kullanıcı dostu arayüze sahip kapsamlı finans ve yönetim platformu.
+Türkiye Finans staj programı kapsamında geliştirilen, **Next.js (App Router)** ve **SSR (Server-Side Rendering)** mimarisine sahip modern kurumsal finans ve portföy yönetim platformu.
 
 ---
 
 ## 📌 Proje Hakkında
 
-Bu proje, kurum içi finansal süreçleri optimize etmek, bütçe/raporlama yönetimini kolaylaştırmak ve yapay zeka destekli finansal analizler sunmak amacıyla staj süreci boyunca geliştirilmektedir.
+Bu proje, kurum içi finansal süreçleri optimize etmek, bütçe/raporlama yönetimini kolaylaştırmak ve sunucu taraflı hızlı veri işleme (SSR) yetenekleriyle yüksek performanslı kurumsal göstergeler sunmak amacıyla geliştirilmektedir.
 
 ### 🌟 Temel Özellikler
-- **Finansal Analiz & Raporlama:** Bilanço, gelir tablosu ve mizan raporlarının takibi.
-- **Kullanıcı & Firma Yönetimi:** Yetkilendirme (Admin / Kullanıcı) ve firma onay süreçleri.
-- **Modern Arayüz:** Hızlı, responsive ve estetik kullanıcı deneyimi.
-- **Yapay Zeka Destekli Öngörüler:** Finansal veriler üzerinden otomatik tahminleme ve içgörüler.
+- **Server-Side Rendering (SSR):** Sunucuda anlık render edilen ve sıfır bekleme süresiyle yüklenen dinamik finansal veriler.
+- **Finansal Analiz & Raporlama:** Portföy büyüklüğü, nakit akışı, net varlık ve işlem geçmişi takibi.
+- **Piyasa & Döviz Kurları:** Canlı borsa endeksleri ve döviz kuru takibi.
+- **Modern & Estetik Arayüz:** Glassmorphism, karanlık tema, mikro-animasyonlar ve tam responsive tasarım.
 
 ---
 
 ## 🏗️ Mimari ve Kullanılan Teknolojiler
 
-- **Frontend:** Flutter (Web & Mobil)
-- **Backend:** Python (FastAPI, Uvicorn, SQLAlchemy)
-- **Yapay Zeka / LLM:** Google Gemini AI / LLM Entegrasyonu
-- **Veritabanı:** SQLite / PostgreSQL
+- **Frontend & SSR Çatısı:** Next.js 15 (App Router & React Server Components)
+- **Kütüphaneler:** React 19, Lucide React (İkon Seti)
+- **Tip Güvenliği:** TypeScript
+- **Stil & Tasarım:** Vanilla CSS Tasarım Sistemi (Custom Properties, Glassmorphism)
 - **Versiyon Kontrolü:** Git & GitHub
 
 ---
@@ -34,21 +34,30 @@ git clone https://github.com/SametAlici/staj.git
 cd staj
 ```
 
-### 2. Backend Kurulumu
+### 2. Bağımlılıkları Yükleyin
 ```bash
-cd backend
-python -m venv venv
-source venv/bin/activate  # Windows için: venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8000
+npm install
 ```
 
-### 3. Frontend (Flutter) Kurulumu
+### 3. Geliştirme Sunucusunu Başlatın (Development)
 ```bash
-cd flutter_app
-flutter pub get
-flutter run -d chrome
+npm run dev
 ```
+Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresine giderek uygulamayı görüntüleyebilirsiniz.
+
+### 4. Üretim Derlemesi ve SSR Çalıştırma (Production)
+```bash
+npm run build
+npm start
+```
+
+---
+
+## 💡 SSR (Server-Side Rendering) Nedir?
+
+Next.js App Router mimarisi sayesinde `src/app/page.tsx` sayfası bir **Server Component** olarak çalışır. 
+- Her sayfa isteğinde veriler sunucuda çekilir, HTML olarak derlenir ve istemciye gönderilir.
+- Böylece istemci (tarayıcı) tarafında ekstra API bekleme süresi olmadan içerik anında açılır.
 
 ---
 
@@ -81,11 +90,3 @@ git push origin ozellik/<kullanici_adi-veya-ozellik>
 - **Ali Solmaz**
 
 *Türkiye Finans Staj Projesi — 2026*
-
----
-
-## 📝 Geliştirme Notları & Günlük
-
-- `v0.1.0`: İlk proje deposu ve temel dizin yapısı oluşturuldu.
-- `v0.1.1`: README dökümantasyonu zenginleştirildi, mimari ve çalıştırma adımları eklendi.
-- `v0.1.2`: Ekip iş akışı (branching strategy) ve geliştirici bilgileri güncellendi.
