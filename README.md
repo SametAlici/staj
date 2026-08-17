@@ -21,3 +21,6 @@ cd staj
 
 **Ali Solmaz**  
 Staj Projesi — 2026
+
+## Geliştirme Notları
+- Deneme commiti başarıyla eklendi.
