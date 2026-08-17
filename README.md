@@ -15,7 +15,7 @@ cd staj
 
 ## Kullanılan Teknolojiler
 
-- Git & GitHub
+- Gi& GitHub
 
 ## Geliştirici
 
